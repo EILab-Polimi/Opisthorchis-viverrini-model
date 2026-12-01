@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+matplotlib
+joblib
+scikit-learn
+SALib
+pypalettes
+jupyter
