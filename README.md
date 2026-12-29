@@ -107,11 +107,11 @@ is short, lower `SENS_JOBS` or `SENS_BLOCK` in the first cell of Section 12.
 
 Code, data and figures in this repository are released under the
 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
-licence (see `LICENSE`).
+licence.
 
-## Archived release:
+## Archived release
 
-This codeis is also archived in:
+This code is also archived in:
 
 > Invernizzi, B., Rinaldo, A., & Castelletti, A. (2026). *EILab-Polimi/Opisthorchis-viverrini-model: v4.0.0*
 > (v4.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.20392405
