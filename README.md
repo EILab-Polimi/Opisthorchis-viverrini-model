@@ -3,7 +3,7 @@
 Code and simulation outputs of the article
 
 > Invernizzi B, Rinaldo A and Castelletti A. *Dam-induced river fragmentation alters the spread of
-> fish-borne parasites*. Earth's Future (submitted).
+> fish-borne parasites*.
 
 We extend the spatially explicit transmission model of *O. viverrini* of Trevisin et al. (2025,
 *Ecohydrology* 18 e2754) to represent dams as barriers to fish movement and as sources of snail habitat,
@@ -116,5 +116,3 @@ This code is also archived in:
 > Invernizzi, B., Rinaldo, A., & Castelletti, A. (2026). *EILab-Polimi/Opisthorchis-viverrini-model: v4.0.0*
 > (v4.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.20392405
 
-The DOI above is the *concept DOI*: it always resolves to the latest version. The exact version used
-in the article is v4.0.0, https://doi.org/10.5281/zenodo.25759820.
